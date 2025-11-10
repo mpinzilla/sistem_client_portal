@@ -1,0 +1,231 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #eef1f6;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+/* Link Font Google Poppins (opsional, bisa taruh di HTML)
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+*/
+
+/* =========================
+   DASHBOARD STYLE
+========================= */
+
+.dashboard-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.stats-card {
+    padding: 25px;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.stats-card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.stats-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4f79ff;
+    margin-top: 10px;
+}
+
+
+
+/* =========================
+   FORM STYLE
+========================= */
+.form-container {
+    width: 400px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+}
+
+.main {
+    margin-left: 250px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+form button,
+form .btn {
+    width: fit-content;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    width: 230px;
+    background: linear-gradient(180deg, #1f2a36, #0f151c);
+    color: #fff;
+    position: fixed;
+    height: 100vh;
+    padding: 20px 0;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #bfc4cc;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+    border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+    background: #2c3e50;
+    color: #fff;
+    border-left: 3px solid #4f79ff;
+    padding-left: 30px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main {
+    margin-left: 250px;
+    padding: 25px;
+}
+
+/* Card wrapper untuk konten (optional) */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+
+/* =========================
+   TABLE STYLE
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+table thead {
+    background: #2c3e50;
+    color: #fff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+tr:hover {
+    background: #e8eef7;
+}
+
+
+/* =========================
+   BUTTON STYLE
+========================= */
+.btn {
+    padding: 8px 15px;
+    background: #4f79ff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #6b8bff;
+    transform: translateY(-2px);
+}
+
+
+/* Variant button delete */
+.btn-danger {
+    background: #e74c3c;
+}
+
+.btn-danger:hover {
+    background: #ff6658;
+}
+
+/* Logo lebih rapi */
+.logo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-icon {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+
+/* =========================
+   SMOOTH ANIMATION
+========================= */
+* {
+    transition: all 0.2s ease-in-out;
+}
